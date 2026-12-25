@@ -1,0 +1,3 @@
+export const languages=[["en","English"],["hi","हिन्दी · Hindi"],["es","Español · Spanish"],["fr","Français · French"],["ar","العربية · Arabic"],["pt","Português · Portuguese"],["de","Deutsch · German"],["bn","বাংলা · Bengali"],["ta","தமிழ் · Tamil"],["te","తెలుగు · Telugu"],["ml","മലയാളം · Malayalam"],["mr","मराठी · Marathi"],["kn","ಕನ್ನಡ · Kannada"],["gu","ગુજરાતી · Gujarati"],["ur","اردو · Urdu"],["zh","中文 · Chinese"],["ja","日本語 · Japanese"],["ko","한국어 · Korean"],["id","Indonesia · Indonesian"],["it","Italiano · Italian"],["tr","Türkçe · Turkish"],["ru","Русский · Russian"],["sw","Kiswahili · Swahili"],["vi","Tiếng Việt · Vietnamese"]];
+export const interfaceLanguages=languages.slice(0,6);
+export const rtl=(locale:string)=>["ar","ur"].includes(locale);
